@@ -1,0 +1,164 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 550px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 13px 20px;
+    background: #5271ff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.search-box button:hover {
+    background: #3453db;
+}
+
+#message {
+    color: #d93025;
+    margin: 10px 0;
+}
+
+.weather-info {
+    margin-top: 20px;
+}
+
+.weather-info h2 {
+    color: #333;
+    font-size: 28px;
+}
+
+.main-weather {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+#weatherIcon {
+    font-size: 65px;
+}
+
+#temperature {
+    font-size: 55px;
+    color: #5271ff;
+}
+
+#description {
+    font-size: 19px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.weather-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.card {
+    background: #f1f5ff;
+    padding: 18px 8px;
+    border-radius: 12px;
+}
+
+.card span {
+    font-size: 28px;
+}
+
+.card h3 {
+    font-size: 14px;
+    margin: 10px 0;
+    color: #555;
+}
+
+.card p {
+    color: #5271ff;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+#updatedTime {
+    margin-top: 20px;
+    color: #888;
+    font-size: 12px;
+}
+
+footer {
+    margin-top: 30px;
+    color: #999;
+    font-size: 12px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 450px) {
+    .container {
+        padding: 20px 15px;
+    }
+
+    .weather-cards {
+        grid-template-columns: 1fr;
+    }
+
+    #temperature {
+        font-size: 42px;
+    }
+
+    .search-box button {
+        padding: 12px;
+    }
+}

@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>🌤️ Weather Dashboard</h1>
+            <p>Check the weather anywhere in the world</p>
+        </header>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+            >
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <p id="message" role="status" aria-live="polite"></p>
+
+        <section id="weatherInfo" class="weather-info" hidden>
+            <h2 id="cityName">City</h2>
+            <div class="main-weather">
+                <span id="weatherIcon">🌤️</span>
+                <h1 id="temperature">--°C</h1>
+            </div>
+
+            <p id="description">Weather condition</p>
+
+            <div class="weather-cards">
+                <div class="card">
+                    <span>💧</span>
+                    <h3>Humidity</h3>
+                    <p id="humidity">--%</p>
+                </div>
+
+                <div class="card">
+                    <span>💨</span>
+                    <h3>Wind Speed</h3>
+                    <p id="wind">-- km/h</p>
+                </div>
+
+                <div class="card">
+                    <span>🌡️</span>
+                    <h3>Feels Like</h3>
+                    <p id="feelsLike">--°C</p>
+                </div>
+            </div>
+
+            <p id="updatedTime"></p>
+        </section>
+
+        <footer>
+            <p>Weather Dashboard | Powered by Open-Meteo API</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
